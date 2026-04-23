@@ -1,0 +1,37 @@
+[
+  {
+    "id": "password_reset",
+    "intent": "password_reset",
+    "question": "How do I reset my password?",
+    "answer": "To reset your password, go to the login page, click 'Forgot Password', and follow the reset link sent to your registered email address.",
+    "keywords": ["password", "reset", "forgot password", "login", "sign in"]
+  },
+  {
+    "id": "order_status",
+    "intent": "order_status",
+    "question": "How can I check my order status?",
+    "answer": "You can check your order status from the Orders section of your account dashboard using your order ID.",
+    "keywords": ["order", "status", "track", "shipment", "delivery", "package", "shipped", "where is my order"]
+  },
+  {
+    "id": "refund_policy",
+    "intent": "refund_policy",
+    "question": "What is the refund policy?",
+    "answer": "Refund requests are accepted within 7 days of delivery for eligible orders. Please contact support with your order ID to begin the review.",
+    "keywords": ["refund", "return", "money back", "cancel order", "after delivery", "refund request", "return item"]
+  },
+  {
+    "id": "shipping_time",
+    "intent": "shipping_time",
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping usually takes 3 to 5 business days, while express shipping typically takes 1 to 2 business days.",
+    "keywords": ["shipping", "delivery time", "arrive", "dispatch"]
+  },
+  {
+    "id": "account_update",
+    "intent": "account_update",
+    "question": "How do I update my account details?",
+    "answer": "You can update your account details from the Profile or Account Settings page after signing in.",
+    "keywords": ["account", "profile", "update details", "change email", "change phone"]
+  }
+]

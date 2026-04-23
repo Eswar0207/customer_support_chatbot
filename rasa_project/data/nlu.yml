@@ -1,0 +1,37 @@
+version: "3.1"
+
+nlu:
+  - intent: password_reset
+    examples: |
+      - I forgot my password
+      - help me reset my password
+      - I cannot log in
+      - how do I recover my account password
+
+  - intent: order_status
+    examples: |
+      - where is my order
+      - track my shipment
+      - I want to know my delivery status
+      - has my package shipped
+
+  - intent: refund_policy
+    examples: |
+      - what is your refund policy
+      - can I return my item
+      - I want my money back
+      - how do refunds work
+
+  - intent: shipping_time
+    examples: |
+      - how long does shipping take
+      - when will my order arrive
+      - shipping duration
+      - delivery time estimate
+
+  - intent: account_update
+    examples: |
+      - I want to update my email
+      - change my phone number
+      - edit my account details
+      - update my profile information

@@ -1,0 +1,27 @@
+version: "3.1"
+
+intents:
+  - password_reset
+  - order_status
+  - refund_policy
+  - shipping_time
+  - account_update
+  - nlu_fallback
+
+responses:
+  utter_password_reset:
+    - text: "To reset your password, use the 'Forgot Password' option on the login page."
+  utter_order_status:
+    - text: "You can track your order from the Orders section in your account dashboard."
+  utter_refund_policy:
+    - text: "Refund requests are accepted within 7 days of delivery for eligible orders."
+  utter_shipping_time:
+    - text: "Standard shipping takes 3 to 5 business days and express shipping takes 1 to 2 business days."
+  utter_account_update:
+    - text: "You can update your details from the Profile or Account Settings page."
+  utter_fallback:
+    - text: "Please share a little more detail so I can route your request correctly."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
