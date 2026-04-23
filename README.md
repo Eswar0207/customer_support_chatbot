@@ -75,3 +75,22 @@ Then POST to `http://127.0.0.1:8000/chat` with:
 ## Notes
 
 This implementation stays grounded in the FAQ database. If confidence is low, it falls back to a clarification-style support response instead of hallucinating unsupported policy details.
+
+## Sample Output
+
+Here is an example of what the CLI demo produces:
+
+```text
+User: I forgot my password
+Bot : You can reset your password using the "Forgot Password" link on the login page. An email with reset instructions will be sent to you. (intent=password_reset, intent_confidence=0.683, faq_match=0.564)
+Meta: intent=password_reset intent_confidence=0.683 faq_id=password_reset faq_score=0.564
+--------------------------------
+User: Where can I see if my package has shipped?
+Bot : You can check your order status from the Orders section of your account dashboard using your order ID. (intent=order_status, intent_confidence=0.794, faq_match=0.460)
+Meta: intent=order_status intent_confidence=0.794 faq_id=order_status faq_score=0.460
+--------------------------------
+User: Do you support gift wrapping?
+Bot : I want to make sure I give you the right help. Could you clarify whether you need help with your account, order status, shipping, refunds, or password access?
+Meta: intent=unknown intent_confidence=0.000 faq_id=account_update faq_score=0.116
+--------------------------------
+```
